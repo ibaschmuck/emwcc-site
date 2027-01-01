@@ -74,8 +74,8 @@ h3 { font-weight: 700; letter-spacing: 0; }
 .page-soil .banner h1 { box-shadow: inset 0 -.12em 0 var(--rawhide); }
 
 /* fence line between content and footer */
-.fence-wrap { background: var(--paper); padding: 0 var(--pad); }
-.fence { display: block; width: 100%; height: 30px; color: var(--ink); }
+.fence-wrap { background: var(--ink); padding: 2.5rem var(--pad) 0; }
+.fence { display: block; width: 100%; max-width: var(--max); margin: 0 auto; height: 26px; color: var(--rawhide); opacity: .55; }
 
 /* footer */
 .foot { background: var(--ink); }
