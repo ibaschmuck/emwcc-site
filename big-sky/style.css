@@ -47,6 +47,7 @@ h1, h2, h3 { font-family: "Barlow Condensed", sans-serif; line-height: .98; marg
   position: relative; min-height: 100vh; min-height: 100svh; overflow: hidden;
   background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 48%, var(--sky-low) 86%);
   display: flex; align-items: flex-end;
+  padding-top: 7rem;
 }
 .sun {
   position: absolute; width: 9vw; min-width: 70px; aspect-ratio: 1; border-radius: 50%;
