@@ -1,6 +1,6 @@
 {% assign p = site.data.photos %}
 <section class="hero">
-  <img class="hero-img" src="{{ p.prairie.url }}" alt="{{ p.prairie.alt }}" fetchpriority="high">
+  <img class="hero-img" src="{{ p.prairie.url }}" srcset="{{ p.prairie.url | replace: '1920px-', '1280px-' }} 1280w, {{ p.prairie.url }} 1920w" sizes="100vw" alt="{{ p.prairie.alt }}" fetchpriority="high">
   <div class="hero-grid">
     <div class="hero-text">
       <h1>Most of eastern Montana's wildlife lives on ranch and farm ground.</h1>
@@ -35,16 +35,16 @@
     </div>
   </div>
   <ul class="index">
-    <li class="energy"><a href="energy.html"><img src="{{ p.solar.url }}" alt="{{ p.solar.alt }}" loading="lazy"><span class="idx-label">Energy efficiency</span><span class="idx-text">Variable-speed drives, solar pumping and energy audits that cut pump run-hours.</span></a></li>
-    <li class="water"><a href="water.html"><img src="{{ p.pivot2.url }}" alt="{{ p.pivot2.alt }}" loading="lazy"><span class="idx-label">Water conservation</span><span class="idx-text">Precision irrigation, soil-moisture sensing and remote monitoring.</span></a></li>
-    <li class="soil"><a href="soil.html"><img src="{{ p.soil.url }}" alt="{{ p.soil.alt }}" loading="lazy"><span class="idx-label">Soil retention</span><span class="idx-text">Less runoff, more ground cover and grazing plans that keep topsoil in place.</span></a></li>
-    <li class="wildlife"><a href="wildlife.html"><img src="{{ p.pronghorn.url }}" alt="{{ p.pronghorn.alt }}" loading="lazy"><span class="idx-label">Wildlife</span><span class="idx-text">Nesting cover, passable fences and clean creeks for sage-grouse and pronghorn.</span></a></li>
+    <li class="energy"><a href="energy.html"><img src="{{ p.solar.url | replace: '1920px-', '1280px-' }}" alt="{{ p.solar.alt }}" loading="lazy"><span class="idx-label">Energy efficiency</span><span class="idx-text">Variable-speed drives, solar pumping and energy audits that cut pump run-hours.</span></a></li>
+    <li class="water"><a href="water.html"><img src="{{ p.pivot2.url | replace: '1920px-', '1280px-' }}" alt="{{ p.pivot2.alt }}" loading="lazy"><span class="idx-label">Water conservation</span><span class="idx-text">Precision irrigation, soil-moisture sensing and remote monitoring.</span></a></li>
+    <li class="soil"><a href="soil.html"><img src="{{ p.soil.url | replace: '1920px-', '1280px-' }}" alt="{{ p.soil.alt }}" loading="lazy"><span class="idx-label">Soil retention</span><span class="idx-text">Less runoff, more ground cover and grazing plans that keep topsoil in place.</span></a></li>
+    <li class="wildlife"><a href="wildlife.html"><img src="{{ p.pronghorn.url | replace: '1920px-', '1280px-' }}" alt="{{ p.pronghorn.alt }}" loading="lazy"><span class="idx-label">Wildlife</span><span class="idx-text">Nesting cover, passable fences and clean creeks for sage-grouse and pronghorn.</span></a></li>
   </ul>
 </section>
 
 <section class="section split-sticky">
   <div class="sticky-media">
-    <img src="{{ p.cattle.url }}" alt="{{ p.cattle.alt }}" loading="lazy">
+    <img src="{{ p.cattle.url | replace: '1920px-', '1280px-' }}" alt="{{ p.cattle.alt }}" loading="lazy">
     <p class="credit dark">{{ p.cattle.credit }}</p>
   </div>
   <div class="split-body">
@@ -61,7 +61,7 @@
 </section>
 
 <section class="band">
-  <img src="{{ p.sagegrouse.url }}" alt="{{ p.sagegrouse.alt }}" loading="lazy">
+  <img src="{{ p.sagegrouse.url }}" srcset="{{ p.sagegrouse.url | replace: '1920px-', '1280px-' }} 1280w, {{ p.sagegrouse.url }} 1920w" sizes="100vw" alt="{{ p.sagegrouse.alt }}" loading="lazy">
   <div class="band-text reveal">
     <h2>Water for hay, habitat for grouse.</h2>
     <p>The practices that lower a pump bill also leave nesting cover, open fences and clean creeks. Good ranching and good habitat are the same ground.</p>

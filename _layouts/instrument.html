@@ -25,7 +25,7 @@
 {% assign pkey = site.data.instrument.banners[page.page_key] %}
 {% assign photo = site.data.photos[pkey] %}
 <section class="banner">
-  <img src="{{ photo.url }}" alt="{{ photo.alt }}" fetchpriority="high">
+  <img src="{{ photo.url }}" srcset="{{ photo.url | replace: '1920px-', '1280px-' }} 1280w, {{ photo.url }} 1920w" sizes="100vw" alt="{{ photo.alt }}" fetchpriority="high">
   <div class="banner-text">
     <p class="crumb">{% if site.data.instrument.parents[page.page_key] %}<a href="what-we-do.html">What we do</a> /{% endif %}</p>
     <h1>{{ meta.title }}</h1>

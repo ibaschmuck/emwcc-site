@@ -8,7 +8,7 @@ page_key: credits
   </div>
   <ul class="credits">
   {% for item in site.data.photos %}{% assign ph = item[1] %}
-    <li><img src="{{ ph.url }}" alt="" loading="lazy"><div><p class="cr-title">{{ ph.alt }}</p><p>{{ ph.credit }}</p><p><a href="{{ ph.source }}">Source</a><br>{{ ph.license }}</p></div></li>
+    <li><img src="{{ ph.url | replace: '1920px-', '1280px-' }}" alt="" loading="lazy"><div><p class="cr-title">{{ ph.alt }}</p><p>{{ ph.credit }}</p><p><a href="{{ ph.source }}">Source</a><br>{{ ph.license }}</p></div></li>
   {% endfor %}
   </ul>
 </section>
