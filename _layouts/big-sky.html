@@ -4,7 +4,7 @@
 {% assign meta = site.data.pages[page.page_key] %}
 {% include head.html %}
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;800&family=Barlow:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ '/assets/big-sky/style.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/big-sky/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body class="page-{{ page.page_key }}">
 <a class="skip" href="#main">Skip to content</a>
