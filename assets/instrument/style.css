@@ -181,7 +181,7 @@ p { margin: 0 0 1rem; }
 .lead { font-size: clamp(1.5rem, 1.6vw + 1rem, 2.4rem); line-height: 1.24; letter-spacing: -0.015em; font-weight: 500; max-width: 30em; }
 .intro { font-size: 1.2rem; color: var(--muted); max-width: 40em; }
 .dark .intro { color: #c5cec7; }
-.section > .intro, .section > .lead { margin-left: auto; margin-right: auto; }
+.section > .intro, .section > .lead { max-width: var(--max); margin-left: auto; margin-right: auto; }
 .section > .lead, .section > .intro, .section > h2 { padding-right: min(30%, 26rem); }
 
 .pillars { list-style: none; padding: 0; margin-top: 2.5rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); }
