@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+{% assign meta = site.data.pages[page.page_key] %}
 {% include head.html %}
 <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Libre+Franklin:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/brand/style.css' | relative_url }}">
@@ -21,7 +22,7 @@
 <main id="main">
 {% if page.page_key == 'index' %}{% include brand/hero.html %}{% else %}
 <section class="banner">
-  <h1>{{ site.data.pages[page.page_key].title }}</h1>
+  <h1>{{ meta.title }}</h1>
   {% include brand/fence.html %}
 </section>
 {% endif %}

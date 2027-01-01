@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+{% assign meta = site.data.pages[page.page_key] %}
 {% include head.html %}
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,700;125,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/aerial/style.css' | relative_url }}">
@@ -19,7 +20,7 @@
   </nav>
 </header>
 <main id="main">
-{% if page.page_key == 'index' %}{% include aerial/hero.html %}{% else %}{% include aerial/banner.html title=site.data.pages[page.page_key].title %}{% endif %}
+{% if page.page_key == 'index' %}{% include aerial/hero.html %}{% else %}{% include aerial/banner.html title=meta.title %}{% endif %}
 {{ content }}
 </main>
 <footer class="foot">
