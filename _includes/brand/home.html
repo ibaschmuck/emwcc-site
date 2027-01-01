@@ -1,0 +1,99 @@
+{% assign p = site.data.photos %}
+<section class="hero">
+  <img class="hero-img" src="{{ p.cattle.url }}" srcset="{{ p.cattle.url | replace: '1920px-', '1280px-' }} 1280w, {{ p.cattle.url }} 1920w" sizes="100vw" alt="{{ p.cattle.alt }}" fetchpriority="high">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <h1>Keep working lands working.</h1>
+      <p>We help eastern Montana ranchers and farmers put proven technology to work, saving energy, water and soil, and leaving room for wildlife.</p>
+      <div class="actions">
+        <a class="btn" href="producers.html">For producers</a>
+        <a class="btn ghost" href="get-involved.html#give">Support the work</a>
+      </div>
+    </div>
+    <dl class="readout" aria-label="What we bring to the ranch">
+      <div><dt>Energy</dt><dd>Lower pump bills</dd></div>
+      <div><dt>Water</dt><dd>Every drop where it counts</dd></div>
+      <div><dt>Soil</dt><dd>Topsoil stays put</dd></div>
+      <div><dt>Wildlife</dt><dd>Room to roam</dd></div>
+    </dl>
+  </div>
+  <p class="credit">{{ p.cattle.credit }}</p>
+</section>
+
+<section class="section mission reveal">
+  <div class="grid">
+    <p class="label">Our mission</p>
+    <p class="statement">We bring advanced technology and practices to ranchers and farmers that make sustainability and wildlife conservation possible, through energy efficiency, water conservation and soil retention.</p>
+  </div>
+</section>
+
+<section class="section reveal">
+  <div class="grid">
+    <div class="section-head">
+      <h2>Conservation that pencils out</h2>
+      <p>Ranchers are the original conservationists. We bring the tools and the funding; you know the ground. If a practice doesn't lower operating costs or make the place more resilient, we don't push it.</p>
+    </div>
+  </div>
+  <ul class="index">
+    <li class="energy"><a href="energy.html"><img src="{{ p.solar_tank.url | replace: '1920px-', '1280px-' }}" alt="{{ p.solar_tank.alt }}" loading="lazy"><span class="idx-label">Energy efficiency</span><span class="idx-text">Variable-speed drives, solar stock water and energy audits that cut pump run-hours.</span></a></li>
+    <li class="water"><a href="water.html"><img src="{{ p.pivot3.url | replace: '1920px-', '1280px-' }}" alt="{{ p.pivot3.alt }}" loading="lazy"><span class="idx-label">Water conservation</span><span class="idx-text">Pivots, soil-moisture sensing and remote monitoring from the pickup.</span></a></li>
+    <li class="soil"><a href="soil.html"><img src="{{ p.soil2.url | replace: '1920px-', '1280px-' }}" alt="{{ p.soil2.alt }}" loading="lazy"><span class="idx-label">Soil retention</span><span class="idx-text">Grazing plans, ground cover and less runoff keep topsoil on the ranch.</span></a></li>
+    <li class="wildlife"><a href="wildlife.html"><img src="{{ p.pronghorn2.url | replace: '1920px-', '1280px-' }}" alt="{{ p.pronghorn2.alt }}" loading="lazy"><span class="idx-label">Wildlife</span><span class="idx-text">Smooth-wire fence, escape ramps and nesting cover for pronghorn and grouse.</span></a></li>
+  </ul>
+</section>
+
+<section class="section split-sticky">
+  <div class="sticky-media">
+    <img src="{{ p.cowboy.url | replace: '1920px-', '1280px-' }}" alt="{{ p.cowboy.alt }}" loading="lazy">
+    <p class="credit dark">{{ p.cowboy.credit }}</p>
+  </div>
+  <div class="split-body">
+    <h2>It starts with a drive out to your place</h2>
+    <ol class="stages">
+      <li class="reveal"><span class="stage">Day one</span><h3>Walk the ground together</h3><p>Your goals come first: power costs, water, labor, forage and the wildlife you'd like to see more of.</p></li>
+      <li class="reveal"><span class="stage">Plan</span><h3>Pick the tools that fit</h3><p>Sometimes it's one drive on one pump. Sometimes it's a full stock-water plan.</p></li>
+      <li class="reveal"><span class="stage">Fund</span><h3>Line up the cost-share</h3><p>We match the project to federal, state and utility programs and handle the paperwork with you.</p></li>
+      <li class="reveal"><span class="stage">Build</span><h3>Build it with your dealer</h3><p>Local, certified irrigation dealers who stand by their work do the install.</p></li>
+      <li class="reveal"><span class="stage">Every season</span><h3>See what changed</h3><p>Meters and sensors show the savings. Your data stays yours.</p></li>
+    </ol>
+    <a class="btn" href="producers.html">For producers</a>
+  </div>
+</section>
+
+<section class="band band-right">
+  <img src="{{ p.lek.url }}" srcset="{{ p.lek.url | replace: '1920px-', '1280px-' }} 1280w, {{ p.lek.url }} 1920w" sizes="100vw" alt="{{ p.lek.alt }}" loading="lazy">
+  <div class="band-text reveal">
+    <h2>Good ranching and good habitat are the same ground.</h2>
+    <p>The practices that lower a pump bill also leave nesting cover, open fences and clean creeks.</p>
+    <a class="btn light" href="wildlife.html">Wildlife on working land</a>
+  </div>
+  <p class="credit">{{ p.lek.credit }}</p>
+</section>
+
+<section class="section reveal">
+  <div class="grid funding-row">
+    <div>
+      <h2>We help you find the <span class="nowrap">cost-share.</span></h2>
+      <p>Federal, state and utility programs can cover much of the cost of efficient pumps, pivots and stock water. We sort out which ones fit and walk you through the paperwork.</p>
+      <a class="btn" href="producers.html">See funding programs</a>
+    </div>
+    <ul class="program-list">
+      <li><span>NRCS</span>EQIP cost-share</li>
+      <li><span>NRCS</span>On-Farm Energy Initiative</li>
+      <li><span>USDA</span>Rural Energy for America Program</li>
+      <li><span>Montana DNRC</span>Irrigation Development Grants</li>
+      <li><span>Utilities</span>Drive and pump rebates</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section dark cta reveal">
+  <div class="grid">
+    <h2>Talk to us about your place.</h2>
+    <p>Tell us your county and what's costing you the most. We'll set up a time to come out.</p>
+    <div class="actions">
+      <a class="btn light" href="contact.html">Contact us</a>
+      <a class="btn ghost" href="get-involved.html#give">Support the work</a>
+    </div>
+  </div>
+</section>

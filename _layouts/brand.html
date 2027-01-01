@@ -3,15 +3,17 @@
 <head>
 {% assign meta = site.data.pages[page.page_key] %}
 {% include head.html %}
-<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Libre+Franklin:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/instrument/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <link rel="stylesheet" href="{{ '/assets/brand/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<script src="{{ '/assets/instrument/reveal.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </head>
 <body class="page-{{ page.page_key }}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <a class="brand" href="./">
     {% include brand/mark.html %}
-    <span>Eastern Montana Wildlife<br>Conservation Corporation</span>
+    <span class="brand-name"><span class="n1">Eastern Montana</span><span class="n2">Wildlife Conservation Corporation</span></span>
   </a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
   <nav id="site-nav" aria-label="Main">
@@ -20,20 +22,41 @@
   </nav>
 </header>
 <main id="main">
-{% if page.page_key == 'index' %}{% include brand/hero.html %}{% else %}
+{% if page.page_key != 'index' %}
+{% assign pkey = site.data.brand.banners[page.page_key] %}
+{% assign photo = site.data.photos[pkey] %}
 <section class="banner">
-  <h1>{{ meta.title }}</h1>
-  {% include brand/fence.html %}
+  <img src="{{ photo.url }}" srcset="{{ photo.url | replace: '1920px-', '1280px-' }} 1280w, {{ photo.url }} 1920w" sizes="100vw" alt="{{ photo.alt }}" fetchpriority="high">
+  <div class="banner-text">
+    <p class="crumb">{% if site.data.brand.parents[page.page_key] %}<a href="what-we-do.html">What we do</a> /{% endif %}</p>
+    <h1>{{ meta.title }}</h1>
+  </div>
+  <p class="credit">{{ photo.credit }}</p>
 </section>
 {% endif %}
 {{ content }}
 </main>
+<div class="fence-wrap" aria-hidden="true">{% include brand/fence.html %}</div>
 <footer class="foot">
-  {% include brand/mark.html %}
-  <p class="foot-name">{{ site.title }}</p>
-  <ul class="foot-links">{% include nav.html %}</ul>
-  <p>{{ site.data.site.email }} &nbsp;/&nbsp; {{ site.data.site.phone }}</p>
-  <p class="draft">Draft design: copy and contact details are placeholders to be confirmed.</p>
+  <div class="foot-grid">
+    <div class="foot-id">
+      {% include brand/mark.html %}
+      <p class="foot-name">{{ site.title }}</p>
+      <p class="foot-mission">Technology and practices for energy efficiency, water conservation, soil retention and wildlife on eastern Montana ranches and farms.</p>
+    </div>
+    <div>
+      <p class="foot-h">Site</p>
+      <ul class="foot-links">{% include nav.html %}</ul>
+    </div>
+    <div>
+      <p class="foot-h">Contact</p>
+      <p>{{ site.data.site.email }}<br>{{ site.data.site.phone }}<br>{{ site.data.site.mailing_address }}</p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <p>Draft design: copy and contact details are placeholders to be confirmed.</p>
+    <p><a href="credits.html">Photo credits</a></p>
+  </div>
 </footer>
 </body>
 </html>

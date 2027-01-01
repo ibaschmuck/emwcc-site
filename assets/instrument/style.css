@@ -38,13 +38,10 @@ p { margin: 0 0 1rem; }
   border-bottom: 1px solid var(--rule);
 }
 .brand { display: flex; align-items: center; gap: .8rem; text-decoration: none; }
-.brand-name { font-weight: 700; font-size: .95rem; line-height: 1.15; letter-spacing: -0.005em; }
-.brand-mark { display: grid; grid-template-columns: 1fr 1fr; width: 28px; height: 28px; gap: 2px; flex: none; }
-.brand-mark i { display: block; }
-.brand-mark i:nth-child(1) { background: var(--wheat); }
-.brand-mark i:nth-child(2) { background: var(--sky); }
-.brand-mark i:nth-child(3) { background: var(--soil); }
-.brand-mark i:nth-child(4) { background: var(--sage); }
+.brand .mark { width: 38px; height: 38px; color: var(--ink); flex: none; }
+.brand-name { display: flex; flex-direction: column; line-height: 1.15; }
+.brand-name .n1 { font-weight: 700; font-size: 1rem; letter-spacing: -0.01em; }
+.brand-name .n2 { font-weight: 400; font-size: .84rem; color: var(--muted); }
 #site-nav { display: flex; align-items: center; gap: 1.75rem; }
 #site-nav ul { list-style: none; display: flex; gap: 1.5rem; margin: 0; padding: 0; }
 #site-nav ul a { text-decoration: none; font-size: .95rem; font-weight: 500; color: var(--muted); padding: .3rem 0; }
@@ -234,7 +231,7 @@ p { margin: 0 0 1rem; }
 /* ---------------- footer ---------------- */
 .foot { background: var(--ink); color: #c5cec7; padding: clamp(3.5rem, 6vw, 5rem) var(--pad) 2rem; font-size: 1rem; }
 .foot-grid { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 3fr) minmax(0, 3fr); gap: 2.5rem var(--gap); }
-.foot .brand-mark { margin-bottom: 1.1rem; }
+.foot .mark { width: 48px; height: 48px; color: var(--wheat); margin-bottom: 1.1rem; display: block; }
 .foot-name { color: #fff; font-weight: 700; font-size: 1.15rem; margin-bottom: .5rem; }
 .foot-mission { max-width: 30em; }
 .foot-h { font-family: var(--mono); font-size: .8rem; color: #8fa197; margin-bottom: .75rem; }
@@ -263,7 +260,9 @@ p { margin: 0 0 1rem; }
 }
 @media (max-width: 720px) {
   body { font-size: 1.0625rem; }
-  .brand-name { font-size: .82rem; }
+  .brand .mark { width: 32px; height: 32px; }
+  .brand-name .n1 { font-size: .9rem; }
+  .brand-name .n2 { font-size: .74rem; }
   .mission .label, .statement, .section-head, .cta .grid > * { grid-column: 1 / -1; }
   .mission .label { margin-bottom: 1rem; padding: 0; }
   .index, .pillars { grid-template-columns: 1fr; }

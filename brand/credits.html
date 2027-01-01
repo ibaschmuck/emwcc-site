@@ -1,0 +1,14 @@
+---
+layout: brand
+page_key: credits
+---
+<section class="section">
+  <div class="grid">
+    <div class="section-head"><p>Photos used on this design, with their sources and licenses.</p></div>
+  </div>
+  <ul class="credits">
+  {% for item in site.data.photos %}{% assign ph = item[1] %}
+    <li><img src="{{ ph.url | replace: '1920px-', '1280px-' }}" alt="" loading="lazy"><div><p class="cr-title">{{ ph.alt }}</p><p>{{ ph.credit }}</p><p><a href="{{ ph.source }}">Source</a><br>{{ ph.license }}</p></div></li>
+  {% endfor %}
+  </ul>
+</section>

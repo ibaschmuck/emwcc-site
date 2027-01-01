@@ -1,0 +1,17 @@
+# Which photo (key in photos.yml) heads each inner page of the Ranch Brand design.
+banners:
+  about: cowboy
+  what-we-do: prairie2
+  energy: solar_tank
+  water: pivot3
+  soil: soil2
+  wildlife: pronghorn2
+  producers: cattle
+  get-involved: coulee
+  contact: prairie
+  credits: prairie2
+parents:
+  energy: true
+  water: true
+  soil: true
+  wildlife: true
