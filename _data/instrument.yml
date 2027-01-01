@@ -1,0 +1,17 @@
+# Which photo (key in photos.yml) heads each inner page of the Field Instrument design.
+banners:
+  about: cattle
+  what-we-do: pivot
+  energy: solar
+  water: pivot2
+  soil: soil
+  wildlife: pronghorn
+  producers: pivot3
+  get-involved: creek
+  contact: prairie2
+  credits: prairie2
+parents:
+  energy: true
+  water: true
+  soil: true
+  wildlife: true

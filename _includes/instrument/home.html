@@ -1,0 +1,99 @@
+{% assign p = site.data.photos %}
+<section class="hero">
+  <img class="hero-img" src="{{ p.prairie.url }}" alt="{{ p.prairie.alt }}" fetchpriority="high">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <h1>Most of eastern Montana's wildlife lives on ranch and farm ground.</h1>
+      <p>So that's where we work: with producers, on technology that saves energy, water and soil.</p>
+      <div class="actions">
+        <a class="btn" href="producers.html">For producers</a>
+        <a class="btn ghost" href="what-we-do.html">What we do</a>
+      </div>
+    </div>
+    <dl class="readout" aria-label="What changes on a partner operation">
+      <div><dt>Pump speed</dt><dd>Matched to demand</dd></div>
+      <div><dt>Irrigation</dt><dd>Scheduled by soil moisture</dd></div>
+      <div><dt>Stock water</dt><dd>Off the creek</dd></div>
+      <div><dt>Nesting cover</dt><dd>Left standing</dd></div>
+    </dl>
+  </div>
+  <p class="credit">{{ p.prairie.credit }}</p>
+</section>
+
+<section class="section mission reveal">
+  <div class="grid">
+    <p class="label">Our mission</p>
+    <p class="statement">We bring advanced technology and practices to ranchers and farmers that make sustainability and wildlife conservation possible, through energy efficiency, water conservation and soil retention.</p>
+  </div>
+</section>
+
+<section class="section reveal">
+  <div class="grid">
+    <div class="section-head">
+      <h2>Every drop, every kilowatt, every acre</h2>
+      <p>We put proven tools on working land and help producers pay for them. If a practice doesn't lower operating costs or make the operation more resilient, we don't push it.</p>
+    </div>
+  </div>
+  <ul class="index">
+    <li class="energy"><a href="energy.html"><img src="{{ p.solar.url }}" alt="{{ p.solar.alt }}" loading="lazy"><span class="idx-label">Energy efficiency</span><span class="idx-text">Variable-speed drives, solar pumping and energy audits that cut pump run-hours.</span></a></li>
+    <li class="water"><a href="water.html"><img src="{{ p.pivot2.url }}" alt="{{ p.pivot2.alt }}" loading="lazy"><span class="idx-label">Water conservation</span><span class="idx-text">Precision irrigation, soil-moisture sensing and remote monitoring.</span></a></li>
+    <li class="soil"><a href="soil.html"><img src="{{ p.soil.url }}" alt="{{ p.soil.alt }}" loading="lazy"><span class="idx-label">Soil retention</span><span class="idx-text">Less runoff, more ground cover and grazing plans that keep topsoil in place.</span></a></li>
+    <li class="wildlife"><a href="wildlife.html"><img src="{{ p.pronghorn.url }}" alt="{{ p.pronghorn.alt }}" loading="lazy"><span class="idx-label">Wildlife</span><span class="idx-text">Nesting cover, passable fences and clean creeks for sage-grouse and pronghorn.</span></a></li>
+  </ul>
+</section>
+
+<section class="section split-sticky">
+  <div class="sticky-media">
+    <img src="{{ p.cattle.url }}" alt="{{ p.cattle.alt }}" loading="lazy">
+    <p class="credit dark">{{ p.cattle.credit }}</p>
+  </div>
+  <div class="split-body">
+    <h2>How a partnership works</h2>
+    <ol class="stages">
+      <li class="reveal"><span class="stage">Assess</span><h3>Walk the place together</h3><p>We start on your ground with your goals: power costs, water, labor, forage and wildlife.</p></li>
+      <li class="reveal"><span class="stage">Plan</span><h3>Pick the tools that fit</h3><p>Nothing goes in that doesn't make sense for the operation. Sometimes it's one drive; sometimes it's a full water plan.</p></li>
+      <li class="reveal"><span class="stage">Fund</span><h3>Line up the cost-share</h3><p>We match the project to federal, state and utility programs and help with applications and energy audits.</p></li>
+      <li class="reveal"><span class="stage">Install</span><h3>Build it with your dealer</h3><p>We work alongside local, certified irrigation dealers who stand by their work.</p></li>
+      <li class="reveal"><span class="stage">Measure</span><h3>See what changed</h3><p>Meters and sensors show the savings. You see every number, and you decide what's shared.</p></li>
+    </ol>
+    <a class="btn" href="producers.html">For producers</a>
+  </div>
+</section>
+
+<section class="band">
+  <img src="{{ p.sagegrouse.url }}" alt="{{ p.sagegrouse.alt }}" loading="lazy">
+  <div class="band-text reveal">
+    <h2>Water for hay, habitat for grouse.</h2>
+    <p>The practices that lower a pump bill also leave nesting cover, open fences and clean creeks. Good ranching and good habitat are the same ground.</p>
+    <a class="btn light" href="wildlife.html">Wildlife on working land</a>
+  </div>
+  <p class="credit">{{ p.sagegrouse.credit }}</p>
+</section>
+
+<section class="section reveal">
+  <div class="grid funding-row">
+    <div>
+      <h2>We help you find the cost-share.</h2>
+      <p>Federal, state and utility programs can cover much of the cost of efficient pumps, precision irrigation and stock water. We sort out which ones fit and walk you through the paperwork.</p>
+      <a class="btn" href="producers.html">See funding programs</a>
+    </div>
+    <ul class="program-list">
+      <li><span>NRCS</span>EQIP cost-share</li>
+      <li><span>NRCS</span>On-Farm Energy Initiative</li>
+      <li><span>USDA</span>Rural Energy for America Program</li>
+      <li><span>Montana DNRC</span>Irrigation Development Grants</li>
+      <li><span>Utilities</span>Drive and pump rebates</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section dark cta reveal">
+  <div class="grid">
+    <h2>Talk to us about your place.</h2>
+    <p>Tell us your county and what's costing you the most. We'll set up a time to come out.</p>
+    <div class="actions">
+      <a class="btn light" href="contact.html">Contact us</a>
+      <a class="btn ghost" href="get-involved.html#give">Support the work</a>
+    </div>
+  </div>
+</section>

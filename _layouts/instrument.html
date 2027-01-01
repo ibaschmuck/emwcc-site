@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% assign meta = site.data.pages[page.page_key] %}
+{% include head.html %}
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,400;100,500;100,700;112,800&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/instrument/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<script src="{{ '/assets/instrument/reveal.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+</head>
+<body class="page-{{ page.page_key }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="./">
+    <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="brand-name">Eastern Montana Wildlife<br>Conservation Corporation</span>
+  </a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" aria-label="Main">
+    <ul>{% include nav.html %}</ul>
+    <a class="donate" href="get-involved.html#give">Donate</a>
+  </nav>
+</header>
+<main id="main">
+{% if page.page_key != 'index' %}
+{% assign pkey = site.data.instrument.banners[page.page_key] %}
+{% assign photo = site.data.photos[pkey] %}
+<section class="banner">
+  <img src="{{ photo.url }}" alt="{{ photo.alt }}" fetchpriority="high">
+  <div class="banner-text">
+    <p class="crumb">{% if site.data.instrument.parents[page.page_key] %}<a href="what-we-do.html">What we do</a> /{% endif %}</p>
+    <h1>{{ meta.title }}</h1>
+  </div>
+  <p class="credit">{{ photo.credit }}</p>
+</section>
+{% endif %}
+{{ content }}
+</main>
+<footer class="foot">
+  <div class="foot-grid">
+    <div class="foot-id">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <p class="foot-name">{{ site.title }}</p>
+      <p class="foot-mission">Technology and practices for energy efficiency, water conservation, soil retention and wildlife on eastern Montana ranches and farms.</p>
+    </div>
+    <div>
+      <p class="foot-h">Site</p>
+      <ul class="foot-links">{% include nav.html %}</ul>
+    </div>
+    <div>
+      <p class="foot-h">Contact</p>
+      <p>{{ site.data.site.email }}<br>{{ site.data.site.phone }}<br>{{ site.data.site.mailing_address }}</p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <p>Draft design: copy and contact details are placeholders to be confirmed.</p>
+    <p><a href="credits.html">Photo credits</a></p>
+  </div>
+</footer>
+</body>
+</html>
