@@ -131,6 +131,10 @@ p { margin: 0 0 1rem; }
 .band img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .band::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,35,28,.82) 0%, rgba(20,35,28,.35) 55%, rgba(20,35,28,0) 80%); }
 .band-text { position: relative; z-index: 1; max-width: 36rem; padding: clamp(3rem, 7vw, 6rem) var(--pad); margin-left: max(0px, calc((100vw - var(--max)) / 2 - var(--pad))); }
+.band-right { justify-content: flex-end; }
+.band-right::after { background: linear-gradient(270deg, rgba(20,35,28,.85) 0%, rgba(20,35,28,.45) 45%, rgba(20,35,28,0) 70%); }
+.band-right .band-text { margin-left: 0; margin-right: max(0px, calc((100vw - var(--max)) / 2 - var(--pad))); }
+.nowrap { white-space: nowrap; }
 .band-text p { font-size: 1.15rem; color: rgba(255,255,255,.9); }
 
 /* ---------------- funding row ---------------- */
@@ -267,7 +271,9 @@ p { margin: 0 0 1rem; }
   .row, .split { grid-template-columns: 1fr; }
   .foot-grid { grid-template-columns: 1fr; }
   .readout { min-width: 0; width: 100%; }
-  .band::after { background: linear-gradient(180deg, rgba(20,35,28,.1) 20%, rgba(20,35,28,.85) 100%); }
+  .band::after, .band-right::after { background: linear-gradient(180deg, rgba(20,35,28,.1) 20%, rgba(20,35,28,.85) 100%); }
+  .band-right .band-text { margin-right: 0; }
+  .band img { object-position: 30% center; }
   .credit { max-width: 90%; font-size: .66rem; }
   .credits li { grid-template-columns: 96px minmax(0, 1fr); }
   .credits img { width: 96px; }
