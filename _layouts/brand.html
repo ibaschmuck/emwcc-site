@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include head.html %}
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Libre+Franklin:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/brand/style.css' | relative_url }}">
+</head>
+<body class="page-{{ page.page_key }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="./">
+    {% include brand/mark.html %}
+    <span>Eastern Montana Wildlife<br>Conservation Corporation</span>
+  </a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" aria-label="Main">
+    <ul>{% include nav.html %}</ul>
+    <a class="donate" href="get-involved.html#give">Donate</a>
+  </nav>
+</header>
+<main id="main">
+{% if page.page_key == 'index' %}{% include brand/hero.html %}{% else %}
+<section class="banner">
+  <h1>{{ site.data.pages[page.page_key].title }}</h1>
+  {% include brand/fence.html %}
+</section>
+{% endif %}
+{{ content }}
+</main>
+<footer class="foot">
+  {% include brand/mark.html %}
+  <p class="foot-name">{{ site.title }}</p>
+  <ul class="foot-links">{% include nav.html %}</ul>
+  <p>{{ site.data.site.email }} &nbsp;/&nbsp; {{ site.data.site.phone }}</p>
+  <p class="draft">Draft design: copy and contact details are placeholders to be confirmed.</p>
+</footer>
+</body>
+</html>

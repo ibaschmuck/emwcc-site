@@ -1,0 +1,5 @@
+{%- for item in site.data.nav -%}
+{%- assign current = false -%}
+{%- if item.key == page.page_key or item.children contains page.page_key -%}{%- assign current = true -%}{%- endif %}
+<li><a href="{{ item.href }}"{% if current %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+{%- endfor -%}

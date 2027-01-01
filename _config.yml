@@ -1,0 +1,6 @@
+title: Eastern Montana Wildlife Conservation Corporation
+description: We bring advanced technology and practices to ranchers and farmers that make sustainability and wildlife conservation possible, through energy efficiency, water conservation and soil retention.
+baseurl: /emwcc-site
+url: https://ibaschmuck.github.io
+markdown: kramdown
+exclude: [README.md, Gemfile, Gemfile.lock, tools, vendor]

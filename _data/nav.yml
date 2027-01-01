@@ -1,0 +1,19 @@
+- key: index
+  label: Home
+  href: ./
+- key: about
+  label: About
+  href: about.html
+- key: what-we-do
+  label: What we do
+  href: what-we-do.html
+  children: [energy, water, soil, wildlife]
+- key: producers
+  label: For producers
+  href: producers.html
+- key: get-involved
+  label: Get involved
+  href: get-involved.html
+- key: contact
+  label: Contact
+  href: contact.html

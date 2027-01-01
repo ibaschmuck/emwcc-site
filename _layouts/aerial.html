@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include head.html %}
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,700;125,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/aerial/style.css' | relative_url }}">
+</head>
+<body class="page-{{ page.page_key }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="./">
+    <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><rect x="0" y="0" width="28" height="7" fill="#d6a93f"/><rect x="0" y="7" width="28" height="7" fill="#2d6a86"/><rect x="0" y="14" width="28" height="7" fill="#8a6245"/><rect x="0" y="21" width="28" height="7" fill="#5e7f4c"/></svg>
+    <span>Eastern Montana Wildlife<br>Conservation Corporation</span>
+  </a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" aria-label="Main">
+    <ul>{% include nav.html %}</ul>
+    <a class="donate" href="get-involved.html#give">Donate</a>
+  </nav>
+</header>
+<main id="main">
+{% if page.page_key == 'index' %}{% include aerial/hero.html %}{% else %}{% include aerial/banner.html title=site.data.pages[page.page_key].title %}{% endif %}
+{{ content }}
+</main>
+<footer class="foot">
+  <div class="foot-inner">
+    <div>
+      <p class="foot-name">{{ site.title }}</p>
+      <p>{{ site.data.site.email }}<br>{{ site.data.site.mailing_address }}</p>
+    </div>
+    <ul class="foot-links">{% include nav.html %}</ul>
+  </div>
+  <p class="draft">Draft design: copy and contact details are placeholders to be confirmed.</p>
+</footer>
+</body>
+</html>

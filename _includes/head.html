@@ -1,0 +1,9 @@
+{%- assign meta = site.data.pages[page.page_key] -%}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.page_key == 'index' %}{{ site.title }}{% else %}{{ meta.title }} | {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ meta.description }}">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script src="{{ '/assets/js/menu.js' | relative_url }}" defer></script>

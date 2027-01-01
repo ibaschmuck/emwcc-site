@@ -1,0 +1,30 @@
+index:
+  title: Home
+  description: We bring advanced technology and practices to ranchers and farmers that make sustainability and wildlife conservation possible, through energy efficiency, water conservation and soil retention.
+about:
+  title: About us
+  description: A Montana nonprofit working with ranchers and farmers to put proven conservation technology on working land.
+what-we-do:
+  title: What we do
+  description: Energy efficiency, water conservation, soil retention and wildlife habitat on eastern Montana ranches and farms.
+energy:
+  title: Energy efficiency
+  description: Variable-speed drives, solar pumping and energy audits that cut pump costs on Montana ranches and farms.
+water:
+  title: Water conservation
+  description: Precision irrigation, soil-moisture sensing and remote monitoring for eastern Montana producers.
+soil:
+  title: Soil retention
+  description: Keeping topsoil on the ranch with precise irrigation, grazing management and ground cover.
+wildlife:
+  title: Wildlife
+  description: How well-run working land supports sage-grouse, pronghorn and other eastern Montana wildlife.
+producers:
+  title: For producers
+  description: How a partnership works, and the cost-share programs we help Montana ranchers and farmers apply for.
+get-involved:
+  title: Get involved
+  description: Donate, volunteer, or partner with the Eastern Montana Wildlife Conservation Corporation.
+contact:
+  title: Contact
+  description: Get in touch with the Eastern Montana Wildlife Conservation Corporation.
