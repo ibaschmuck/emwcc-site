@@ -90,6 +90,7 @@ p { margin: 0 0 1rem; }
 /* ---------- content sections ---------- */
 .section { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
 .section > * { max-width: 78rem; }
+.section:not(.dark):not(.alt) + .section:not(.dark):not(.alt) { padding-top: 0; }
 .section.dark { background: var(--ground); color: #f3ead9; }
 .section.alt { background: linear-gradient(180deg, var(--sky-mid), var(--sky-low)); }
 .section.alt h2 { color: #fff; }

@@ -4,7 +4,7 @@
   --red: #a4262c;
   --hide: #c9b79c;
   --denim: #2f4a66;
-  --soft: #f0ede8;
+  --soft: #e6e9ec;
   --muted: #55504d;
   --wrap: 74rem;
   --pad: clamp(1.1rem, 4vw, 3rem);
@@ -67,7 +67,7 @@ p { margin: 0 0 1rem; }
 /* ---------- sections ---------- */
 .section { padding: clamp(3rem, 6.5vw, 5.5rem) var(--pad); }
 .section > * { max-width: var(--wrap); margin-left: auto; margin-right: auto; }
-.section + .section:not(.dark):not(.alt) { padding-top: 0; }
+.section:not(.dark):not(.alt) + .section:not(.dark):not(.alt) { padding-top: 0; }
 .section.dark { background: var(--denim); color: #fff; }
 .section.dark h2 { color: #fff; }
 .section.alt { background: var(--red); color: #fff; }
