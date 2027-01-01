@@ -7,4 +7,4 @@ Jekyll site served by GitHub Pages at https://ibaschmuck.github.io/emwcc-site/
 - Each design has a layout (`_layouts/<design>.html`), its own includes (`_includes/<design>/`) and a stylesheet (`assets/<design>/style.css`).
 - `<design>/<page>.html` files are two-line wrappers; add a page by adding content, a `pages.yml` entry, a nav entry and a wrapper in each design folder.
 
-Local preview: `bundle exec jekyll serve` then open http://localhost:4000/emwcc-site/
+Local preview (Homebrew Ruby 3.3, same major version GitHub Pages uses): `/usr/local/opt/ruby@3.3/bin/bundle exec jekyll serve`, then open http://localhost:4000/emwcc-site/ . First time: `/usr/local/opt/ruby@3.3/bin/bundle config set --local path vendor/bundle && /usr/local/opt/ruby@3.3/bin/bundle install`. Homebrew Ruby 4.x cannot build Jekyll's eventmachine dependency.
